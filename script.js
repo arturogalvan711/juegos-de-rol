@@ -107,7 +107,7 @@ button2.onclick = goCave;
 button3.onclick = fightDragon;
 
 // IMAGEN INICIAL
-setBackground("imagenes/town.webp");
+setBackground("town.webp");
 
 
 function update(location) {
@@ -123,24 +123,24 @@ function update(location) {
 
 function goTown() {
   update(locations[0]);
-  setBackground("imagenes/town.webp");
+  setBackground("town.webp");
 }
 
 function goStore() {
   update(locations[1]);
-  setBackground("imagenes/tienda.jpg");
+  setBackground("tienda.jpg");
 }
 
 function goCave() {
   update(locations[2]);
   button3.innerText = "Go deeper into cave";
   button3.onclick = goDeepCave;
-  setBackground("imagenes/cueva.jpg");
+  setBackground("cueva.jpg");
 }
 
 function goDeepCave() {
   update(locations[3]);
-  setBackground("imagenes/cueva.jpg");
+  setBackground("cueva.jpg");
 }
 
 function buyHealth() {
@@ -219,11 +219,11 @@ function goFight() {
   monsterHealthText.innerText = monsterHealth;
 
   // imagen diferente según el monstruo
-  if (fighting === 0) setBackground("imagenes/slime.webp");
-  if (fighting === 1) setBackground("imagenes/beast.webp");
-  if (fighting === 2) setBackground("imagenes/dragon.webp");
-  if (fighting === 3) setBackground("imagenes/skeleton.png");
-  if (fighting === 4) setBackground("imagenes/cursedtree.png");
+  if (fighting === 0) setBackground("slime.webp");
+  if (fighting === 1) setBackground("beast.webp");
+  if (fighting === 2) setBackground("dragon.webp");
+  if (fighting === 3) setBackground("skeleton.png");
+  if (fighting === 4) setBackground("cursedtree.png");
 }
 
 function attack() {
@@ -295,7 +295,7 @@ function restart() {
 
 function goModifications() {
   update(locations[9]);
-  setBackground("imagenes/town.webp");
+  setBackground("town.webp");
 }
 
 function easterEgg() {
